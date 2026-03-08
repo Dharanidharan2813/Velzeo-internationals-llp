@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products — VELZEO Internationals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <div class="logo-mark">V</div>
+        <div class="logo-text"><h2>VELZEO</h2><span>Internationals</span></div>
+    </a>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+    </nav>
+    <div class="header-buttons">
+        <button class="enquiry-btn" onclick="openPopup()">Enquiry</button>
+        <button class="contact-btn" onclick="openSidebar()">Get Contact</button>
+    </div>
+</header>
+
+<div class="page-hero" style="background-image: linear-gradient(135deg, #0d2018, #1a3a2a);">
+    <div class="page-hero-content">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Products</div>
+        <h1>Our Products</h1>
+    </div>
+</div>
+
+<section class="products-section">
+    <div class="products-intro">
+        <div class="section-label">What We Export</div>
+        <div class="section-title">Four categories. One standard of excellence.</div>
+        <p class="section-subtitle">Every product VELZEO exports is carefully sourced, inspected, and packed to meet international standards and buyer expectations.</p>
+    </div>
+
+    <!-- Eggs -->
+    <div class="product-row">
+        <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=800" alt="Farm Fresh Eggs">
+        </div>
+        <div class="product-info">
+            <span class="product-tag">Category 01</span>
+            <h2>Farm Fresh Eggs</h2>
+            <p>We supply high-quality table eggs from hygienic, well-managed layer farms. Each egg is carefully graded, cleaned, and packed to withstand international transit while retaining freshness and shell strength.</p>
+            <ul>
+                <li>Consistent, export-grade eggs</li>
+                <li>Clean, hygienic handling at every stage</li>
+                <li>Trays, cartons, and bulk packing options</li>
+                <li>Careful palletisation for safe long-distance shipment</li>
+            </ul>
+            <button onclick="openProduct('eggs')">View Details</button>
+        </div>
+    </div>
+
+    <!-- Fruits -->
+    <div class="product-row reverse">
+        <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?w=800" alt="Fresh Fruits">
+        </div>
+        <div class="product-info">
+            <span class="product-tag">Category 02</span>
+            <h2>Fresh Fruits</h2>
+            <p>Sourced from India's most fertile growing regions. We work with trusted growers to ensure fruits are harvested at the right maturity, quickly moved into packing, and prepared for export with maximum care.</p>
+            <ul>
+                <li>Orchard-direct sourcing from reliable farmers</li>
+                <li>Naturally ripened, free from harmful agents</li>
+                <li>Graded by size, colour, and quality</li>
+                <li>Export-ready cartons tailored to destination</li>
+            </ul>
+            <button onclick="openProduct('fruits')">View Details</button>
+        </div>
+    </div>
+
+    <!-- Vegetables -->
+    <div class="product-row">
+        <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800" alt="Fresh Vegetables">
+        </div>
+        <div class="product-info">
+            <span class="product-tag">Category 03</span>
+            <h2>Fresh Vegetables</h2>
+            <p>Farm-fresh vegetables grown under clean and responsible practices. After harvest, vegetables are cleaned, sorted, and packed to maintain freshness during their journey from farm to foreign markets.</p>
+            <ul>
+                <li>Farm-direct procurement</li>
+                <li>Strict grading for uniformity and visual appeal</li>
+                <li>Focus on freshness and shelf life</li>
+                <li>Suitable for wholesale, retail, and HORECA</li>
+            </ul>
+            <button onclick="openProduct('vegetables')">View Details</button>
+        </div>
+    </div>
+
+    <!-- Spices -->
+    <div class="product-row reverse">
+        <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=800" alt="Indian Spices">
+        </div>
+        <div class="product-info">
+            <span class="product-tag">Category 04</span>
+            <h2>Authentic Indian Spices</h2>
+            <p>India is known worldwide for its spices — and VELZEO brings that heritage to your market. A curated range of authentic Indian spices with rich aroma, colour, and flavour that your customers can smell and taste the difference in.</p>
+            <ul>
+                <li>Sourced from trusted spice-growing regions</li>
+                <li>Pure and natural — no artificial colours or fillers</li>
+                <li>Available whole or ground form</li>
+                <li>Bulk or private-label packaging on request</li>
+            </ul>
+            <button onclick="openProduct('spices')">View Details</button>
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCT POPUP -->
+<div class="product-popup" id="productPopup">
+    <div class="product-popup-content">
+        <span class="close-btn" onclick="closeProduct()" style="color:var(--cream);">×</span>
+        <img id="popupImage" alt="">
+        <div class="popup-body">
+            <h3 id="popupTitle"></h3>
+            <p id="popupDescription"></p>
+            <div style="margin-top:20px;">
+                <button class="btn-primary" onclick="openPopup();closeProduct()">Enquire About This Product</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="contact-strip">
+    <div>
+        <h2>Interested in our products?</h2>
+        <p>Send an enquiry and we'll get back to you within 24 hours.</p>
+    </div>
+    <button class="btn-dark" onclick="openPopup()">Request a Quote →</button>
+</div>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <div class="logo"><div class="logo-mark">V</div><div class="logo-text"><h2>VELZEO</h2><span>Internationals</span></div></div>
+            <p>India-based export company focused on eggs, fresh fruits, vegetables, and spices.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/velzeointernationals-undefined-591b053b2/" target="_blank">in</a>
+                <a href="https://www.facebook.com/profile.php?id=61580995882262" target="_blank">f</a>
+                <a href="https://www.instagram.com/velzeo.internationals/" target="_blank">ig</a>
+            </div>
+        </div>
+        <div class="footer-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="product.html">Products</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+        <div class="footer-col"><h4>Products</h4><ul><li><a href="#">Fresh Eggs</a></li><li><a href="#">Fresh Fruits</a></li><li><a href="#">Fresh Vegetables</a></li><li><a href="#">Indian Spices</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><address>45/4 Sathy Main Road,<br>Coimbatore - 641035,<br>Tamil Nadu, India<br><br>📞 +91 9003350190<br>📞 +91 8110080122</address></div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 VELZEO Internationals. All Rights Reserved.</span>
+        <span>Coimbatore, Tamil Nadu, India</span>
+    </div>
+</footer>
+
+<div class="enquiry-modal" id="enquiryModal">
+    <div class="enquiry-content">
+        <span class="close-btn" onclick="closeEnquiry()">×</span>
+        <h2>Send an Enquiry</h2>
+        <p>Fill in your details and our team will contact you shortly.</p>
+        <form class="enquiry-form" onsubmit="return false;">
+            <div class="form-row"><input type="text" placeholder="Full Name" required><input type="email" placeholder="Email Address" required></div>
+            <div class="form-row"><input type="text" placeholder="Phone Number"><input type="text" placeholder="Company Name"></div>
+            <textarea placeholder="Your Message / Product Requirement" rows="4"></textarea>
+            <button type="submit">Submit Enquiry</button>
+        </form>
+    </div>
+</div>
+
+<div class="contact-sidebar" id="contactSidebar">
+    <span class="close-btn" onclick="closeSidebar()">×</span>
+    <div class="sidebar-inner">
+        <h2>Get in Touch</h2><p>We're here to help with your export enquiries.</p>
+        <div class="contact-item"><strong>WhatsApp</strong><a href="https://wa.me/919003350190">+91 9003350190</a></div>
+        <div class="contact-item"><strong>Phone</strong><p>+91 8110080122</p></div>
+        <div class="contact-item"><strong>Address</strong><p>45/4 Sathy Main Road, Sivanandhapuram, Saravampatti, Coimbatore - 641035, Tamil Nadu, India</p></div>
+        <div class="contact-item"><strong>Working Hours</strong><p>Mon – Sat: 9AM – 6PM IST</p></div>
+        <div class="contact-item"><a href="https://maps.app.goo.gl/iDpWfKmMqiHu4CF27" target="_blank" style="color:var(--gold);text-decoration:none;font-weight:600;">📍 View on Google Maps →</a></div>
+        <div class="sidebar-social"><h4>Follow Us</h4><div class="sidebar-social-links"><a href="https://www.linkedin.com/in/velzeointernationals-undefined-591b053b2/" target="_blank">💼 LinkedIn</a><a href="https://www.facebook.com/profile.php?id=61580995882262" target="_blank">📘 Facebook</a><a href="https://www.instagram.com/velzeo.internationals/" target="_blank">📸 Instagram</a></div></div>
+    </div>
+</div>
+
+<a href="https://wa.me/919003350190" class="whatsapp-float" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>

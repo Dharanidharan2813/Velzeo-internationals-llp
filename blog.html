@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog — VELZEO Internationals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <div class="logo-mark">V</div>
+        <div class="logo-text"><h2>VELZEO</h2><span>Internationals</span></div>
+    </a>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+    </nav>
+    <div class="header-buttons">
+        <button class="enquiry-btn" onclick="openPopup()">Enquiry</button>
+        <button class="contact-btn" onclick="openSidebar()">Get Contact</button>
+    </div>
+</header>
+
+<div class="page-hero">
+    <div class="page-hero-content">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Blog</div>
+        <h1>From the Field</h1>
+    </div>
+</div>
+
+<section class="blog-section">
+    <div class="blog-header">
+        <div>
+            <div class="section-label">VELZEO Journal</div>
+            <div class="section-title">Insights from the source.</div>
+        </div>
+        <p style="max-width:400px;font-size:15px;color:var(--text-muted);line-height:1.7;">The real story behind every shipment — right from the farms, markets, and sourcing hubs we work with.</p>
+    </div>
+
+    <!-- Blog intro text from docx -->
+    <div style="background:#1a1a1a;border-radius:10px;padding:40px 48px;margin-bottom:40px;border-left:4px solid var(--gold);">
+        <p style="font-size:16px;line-height:1.85;color:rgba(245,240,232,0.75);max-width:800px;">Welcome to the VELZEO Internationals blog, where we share the real story behind every shipment — right from the farms, markets, and sourcing hubs we work with. Here you'll find photos from the field, insights into how we select our eggs, fruits, vegetables, and spices, and transparent documentation of our processes. We believe that when you can <strong style="color:var(--gold)">see</strong> the journey, it becomes easier to trust the partner behind it.</p>
+    </div>
+
+    <div class="blog-grid">
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800" alt="Farm sourcing">
+            <div class="blog-content">
+                <div class="blog-tag">Sourcing</div>
+                <h3>How We Select Our Farm Partners in India</h3>
+                <p>A behind-the-scenes look at how VELZEO vets and selects farmers and suppliers to ensure consistent quality with every consignment.</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </div>
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=800" alt="Spices">
+            <div class="blog-content">
+                <div class="blog-tag">Products</div>
+                <h3>The Spice Routes: Where Our Indian Spices Come From</h3>
+                <p>India's spice heritage is rich and regional. We explore the growing regions behind the spices VELZEO exports worldwide.</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </div>
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800" alt="Vegetables export">
+            <div class="blog-content">
+                <div class="blog-tag">Export</div>
+                <h3>Understanding Packing & Shelf Life for Export Vegetables</h3>
+                <p>Freshness doesn't happen by chance. Learn about the packing methods we use to ensure vegetables arrive market-ready.</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="contact-strip">
+    <div>
+        <h2>Have questions about our exports?</h2>
+        <p>Our team is happy to answer sourcing or logistics questions.</p>
+    </div>
+    <button class="btn-dark" onclick="openPopup()">Send an Enquiry →</button>
+</div>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <div class="logo"><div class="logo-mark">V</div><div class="logo-text"><h2>VELZEO</h2><span>Internationals</span></div></div>
+            <p>India-based export company focused on eggs, fresh fruits, vegetables, and spices.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/velzeointernationals-undefined-591b053b2/" target="_blank">in</a>
+                <a href="https://www.facebook.com/profile.php?id=61580995882262" target="_blank">f</a>
+                <a href="https://www.instagram.com/velzeo.internationals/" target="_blank">ig</a>
+            </div>
+        </div>
+        <div class="footer-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="product.html">Products</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+        <div class="footer-col"><h4>Products</h4><ul><li><a href="product.html">Fresh Eggs</a></li><li><a href="product.html">Fresh Fruits</a></li><li><a href="product.html">Vegetables</a></li><li><a href="product.html">Indian Spices</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><address>45/4 Sathy Main Road,<br>Coimbatore - 641035,<br>Tamil Nadu, India<br><br>📞 +91 9003350190<br>📞 +91 8110080122</address></div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 VELZEO Internationals. All Rights Reserved.</span>
+        <span>Coimbatore, Tamil Nadu, India</span>
+    </div>
+</footer>
+
+<div class="enquiry-modal" id="enquiryModal">
+    <div class="enquiry-content">
+        <span class="close-btn" onclick="closeEnquiry()">×</span>
+        <h2>Send an Enquiry</h2>
+        <p>Fill in your details and our team will contact you shortly.</p>
+        <form class="enquiry-form" onsubmit="return false;">
+            <div class="form-row"><input type="text" placeholder="Full Name" required><input type="email" placeholder="Email Address" required></div>
+            <div class="form-row"><input type="text" placeholder="Phone Number"><input type="text" placeholder="Company Name"></div>
+            <textarea placeholder="Your Message / Product Requirement" rows="4"></textarea>
+            <button type="submit">Submit Enquiry</button>
+        </form>
+    </div>
+</div>
+
+<div class="contact-sidebar" id="contactSidebar">
+    <span class="close-btn" onclick="closeSidebar()">×</span>
+    <div class="sidebar-inner">
+        <h2>Get in Touch</h2><p>We're here to help with your export enquiries.</p>
+        <div class="contact-item"><strong>WhatsApp</strong><a href="https://wa.me/919003350190">+91 9003350190</a></div>
+        <div class="contact-item"><strong>Phone</strong><p>+91 8110080122</p></div>
+        <div class="contact-item"><strong>Address</strong><p>45/4 Sathy Main Road, Sivanandhapuram, Saravampatti, Coimbatore - 641035, Tamil Nadu, India</p></div>
+        <div class="contact-item"><strong>Working Hours</strong><p>Mon – Sat: 9AM – 6PM IST</p></div>
+        <div class="contact-item"><a href="https://maps.app.goo.gl/iDpWfKmMqiHu4CF27" target="_blank" style="color:var(--gold);text-decoration:none;font-weight:600;">📍 View on Google Maps →</a></div>
+        <div class="sidebar-social"><h4>Follow Us</h4><div class="sidebar-social-links"><a href="https://www.linkedin.com/in/velzeointernationals-undefined-591b053b2/" target="_blank">💼 LinkedIn</a><a href="https://www.facebook.com/profile.php?id=61580995882262" target="_blank">📘 Facebook</a><a href="https://www.instagram.com/velzeo.internationals/" target="_blank">📸 Instagram</a></div></div>
+    </div>
+</div>
+
+<a href="https://wa.me/919003350190" class="whatsapp-float" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
