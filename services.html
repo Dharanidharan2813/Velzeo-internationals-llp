@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services — VELZEO Internationals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <div class="logo-mark">V</div>
+        <div class="logo-text"><h2>VELZEO</h2><span>Internationals</span></div>
+    </a>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+    </nav>
+    <div class="header-buttons">
+        <button class="enquiry-btn" onclick="openPopup()">Enquiry</button>
+        <button class="contact-btn" onclick="openSidebar()">Get Contact</button>
+    </div>
+</header>
+
+<div class="page-hero">
+    <div class="page-hero-content">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Services</div>
+        <h1>Our Services</h1>
+    </div>
+</div>
+
+<section class="services-section">
+    <div class="services-header">
+        <div>
+            <div class="section-label">What We Do</div>
+            <div class="section-title">End-to-end export services built for international buyers.</div>
+        </div>
+        <p class="section-subtitle">From quality verification through to logistics and final delivery, VELZEO manages every step of the export process with transparency and discipline.</p>
+    </div>
+
+    <div class="services-grid">
+        <div class="service-card">
+            <div class="service-icon">🔍</div>
+            <h3>Quality Control & Verification</h3>
+            <p>At VELZEO, quality is non-negotiable. Every product passes through multiple checks before it is cleared for export. Our systems are built so that quality is designed, not guessed.</p>
+            <ul>
+                <li>Rigorous inspection for freshness, size, appearance, and hygiene</li>
+                <li>Only verified and reliable suppliers in our network</li>
+                <li>Packing done to protect product for long-distance transport</li>
+                <li>Shipments adhering to relevant standards and buyer specifications</li>
+            </ul>
+            <button onclick="openService('quality')">Learn More</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📋</div>
+            <h3>Documentation & Transparency</h3>
+            <p>In international trade, a shipment is only as smooth as its documentation. VELZEO treats this with the seriousness it deserves. No surprises — only clear paperwork and clear communication.</p>
+            <ul>
+                <li>Commercial invoices, packing lists, and export documents</li>
+                <li>Compliance with destination-country requirements</li>
+                <li>Clear, timely sharing of all document copies</li>
+                <li>Proactive updates if regulations change</li>
+            </ul>
+            <button onclick="openService('documentation')">Learn More</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🚢</div>
+            <h3>Logistics & Delivery</h3>
+            <p>We understand how critical timing is in the food and agri-trade business. VELZEO works with reliable logistics and shipping partners across air, sea, and land routes to ensure predictable, stress-free delivery.</p>
+            <ul>
+                <li>Shipments dispatched on schedule</li>
+                <li>Monitored throughout transit</li>
+                <li>EXW, FOB, and CIF trade terms available</li>
+                <li>Proper coordination at origin and destination</li>
+            </ul>
+            <button onclick="openService('logistics')">Learn More</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🌍</div>
+            <h3>Global Reach & Partnerships</h3>
+            <p>VELZEO proudly serves clients across the UK, UAE, Qatar, South Asia, and growing markets. We focus on building long-term relationships, not one-time transactions. Trust is the real product we export.</p>
+            <ul>
+                <li>Consistent quality over time</li>
+                <li>Honest feedback on availability and seasons</li>
+                <li>Professional communication and follow-through</li>
+                <li>Tailored solutions per destination market</li>
+            </ul>
+            <button onclick="openService('global')">Learn More</button>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICE POPUP -->
+<div class="service-popup" id="servicePopup">
+    <div class="service-popup-content">
+        <span class="close-btn" onclick="closeService()">×</span>
+        <h2 id="serviceTitle"></h2>
+        <p id="serviceDescription"></p>
+        <div style="margin-top:28px;">
+            <button class="btn-primary" onclick="openPopup();closeService()">Send an Enquiry</button>
+        </div>
+    </div>
+</div>
+
+<div class="contact-strip">
+    <div>
+        <h2>Ready to work with VELZEO?</h2>
+        <p>Our team will help you find the right products and shipping terms.</p>
+    </div>
+    <button class="btn-dark" onclick="openPopup()">Get Started →</button>
+</div>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <div class="logo"><div class="logo-mark">V</div><div class="logo-text"><h2>VELZEO</h2><span>Internationals</span></div></div>
+            <p>India-based export company focused on eggs, fresh fruits, vegetables, and spices.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/velzeointernationals-undefined-591b053b2/" target="_blank">in</a>
+                <a href="https://www.facebook.com/profile.php?id=61580995882262" target="_blank">f</a>
+                <a href="https://www.instagram.com/velzeo.internationals/" target="_blank">ig</a>
+            </div>
+        </div>
+        <div class="footer-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="product.html">Products</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="#">Quality Control</a></li><li><a href="#">Documentation</a></li><li><a href="#">Logistics</a></li><li><a href="#">Global Reach</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><address>45/4 Sathy Main Road,<br>Coimbatore - 641035,<br>Tamil Nadu, India<br><br>📞 +91 9003350190<br>📞 +91 8110080122</address></div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 VELZEO Internationals. All Rights Reserved.</span>
+        <span>Coimbatore, Tamil Nadu, India</span>
+    </div>
+</footer>
+
+<!-- ENQUIRY MODAL -->
+<div class="enquiry-modal" id="enquiryModal">
+    <div class="enquiry-content">
+        <span class="close-btn" onclick="closeEnquiry()">×</span>
+        <h2>Send an Enquiry</h2>
+        <p>Fill in your details and our team will contact you shortly.</p>
+        <div id="formStatus" style="display:none;"></div>
+        <form class="enquiry-form" id="enquiryForm" onsubmit="submitEnquiry(event)">
+            <div class="form-row">
+                <input type="text"  id="inp_name"    placeholder="Full Name *" required>
+                <input type="email" id="inp_email"   placeholder="Email Address *" required>
+            </div>
+            <div class="form-row">
+                <input type="text"  id="inp_phone"   placeholder="Phone Number">
+                <input type="text"  id="inp_company" placeholder="Company Name">
+            </div>
+            <select id="inp_product" style="width:100%;padding:13px 16px;border:1px solid #ddd;border-radius:6px;font-family:'DM Sans',sans-serif;font-size:14px;margin-bottom:16px;color:#555;outline:none;cursor:pointer;background:#fff;">
+                <option value="">— Product Interest (optional) —</option>
+                <option value="eggs">Farm Fresh Eggs</option>
+                <option value="fruits">Fresh Fruits</option>
+                <option value="vegetables">Fresh Vegetables</option>
+                <option value="spices">Authentic Indian Spices</option>
+                <option value="coconut">Fresh Coconuts</option>
+                <option value="other">Other / General Enquiry</option>
+            </select>
+            <textarea id="inp_message" placeholder="Your Message / Product Requirement" rows="4" style="margin-bottom:16px;"></textarea>
+            <button type="submit" id="submitBtn">Submit Enquiry</button>
+        </form>
+    </div>
+</div>
+
+<div class="contact-sidebar" id="contactSidebar">
+    <span class="close-btn" onclick="closeSidebar()">×</span>
+    <div class="sidebar-inner">
+        <h2>Get in Touch</h2><p>We're here to help with your export enquiries.</p>
+        <div class="contact-item"><strong>WhatsApp</strong><a href="https://wa.me/919003350190">+91 9003350190</a></div>
+        <div class="contact-item"><strong>Phone</strong><p>+91 8110080122</p></div>
+        <div class="contact-item"><strong>Address</strong><p>45/4 Sathy Main Road, Sivanandhapuram, Saravampatti, Coimbatore - 641035, Tamil Nadu, India</p></div>
+        <div class="contact-item"><strong>Working Hours</strong><p>Mon – Sat: 9AM – 6PM IST</p></div>
+        <div class="contact-item"><a href="https://maps.app.goo.gl/iDpWfKmMqiHu4CF27" target="_blank" style="color:var(--gold);text-decoration:none;font-weight:600;">📍 View on Google Maps →</a></div>
+        <div class="sidebar-social"><h4>Follow Us</h4><div class="sidebar-social-links"><a href="https://www.linkedin.com/in/velzeointernationals-undefined-591b053b2/" target="_blank">💼 LinkedIn</a><a href="https://www.facebook.com/profile.php?id=61580995882262" target="_blank">📘 Facebook</a><a href="https://www.instagram.com/velzeo.internationals/" target="_blank">📸 Instagram</a></div></div>
+    </div>
+</div>
+
+<a href="https://wa.me/919003350190" class="whatsapp-float" target="_blank">
+    <img src="images/whatsapp.png" alt="WhatsApp">
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
